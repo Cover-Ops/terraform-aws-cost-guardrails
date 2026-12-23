@@ -57,4 +57,4 @@ Full example: [`examples/basic`](examples/basic).
 - Already using the landing zone kit? It includes all of this. Use one, or set `enable_cost_guardrails = false` on the landing zone: both use the same budget and anomaly names.
 
 ## Support
-Open an issue on GitHub. Want Coverops engineers to apply it for you? ₹14,999 + GST per kit, or the fee back if it doesn't apply cleanly: marketplace.coverops.dev.
+Open an issue on GitHub. Want Coverops engineers to apply it for you? ₹19,999 + GST per kit, or the fee back if it doesn't apply cleanly: marketplace.coverops.dev.
