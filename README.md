@@ -58,3 +58,6 @@ Full example: [`examples/basic`](examples/basic).
 
 ## Support
 Open an issue on GitHub. Want Coverops engineers to apply it for you? ₹19,999 + GST per kit, or the fee back if it doesn't apply cleanly: marketplace.coverops.dev.
+
+## Trademarks
+Not affiliated with, endorsed by or sponsored by the owners of AWS, Terraform, OpenTofu and GitHub. These names are used only to describe what the kit works with; any trademarks belong to their owners.
